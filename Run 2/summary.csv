@@ -1,0 +1,8 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Perfomance Testing Users:Main Page,225,12658,54,21103,10269.31,60.000%,.20574,0.53,0.02,2634.0
+Perfomance Testing Users:About Page,225,12657,54,21073,10269.39,60.000%,.20978,0.54,0.02,2636.0
+Perfomance Testing Users:Projects Page,225,12657,54,21064,10269.56,60.000%,.21396,0.55,0.02,2637.2
+Perfomance Testing Users:Certification Page,225,12065,55,21069,10071.33,53.333%,.21831,0.57,0.03,2651.4
+Perfomance Testing Users:Contact Page,225,11261,55,21060,10454.65,53.333%,.22283,0.57,0.03,2636.3
+Perfomance Testing Users:Admin Dashboard,225,11260,57,21061,10456.41,53.333%,.22756,0.59,0.03,2635.3
+TOTAL,1350,12093,54,21103,10318.20,56.667%,1.23397,3.18,0.13,2638.4
